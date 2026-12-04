@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0021-merge-two-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0025-reverse-nodes-in-k-group) |
 | [0203-remove-linked-list-elements](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0203-remove-linked-list-elements) |
+| [0509-fibonacci-number](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0509-fibonacci-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0069-sqrtx) |
+| [0509-fibonacci-number](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0509-fibonacci-number) |
 ## String
 |  |
 | ------- |
@@ -193,4 +195,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0225-implement-stack-using-queues) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
