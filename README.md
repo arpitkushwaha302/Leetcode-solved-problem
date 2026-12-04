@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0101-symmetric-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0110-balanced-binary-tree](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0145-binary-tree-postorder-traversal) |
 ## Depth-First Search
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0101-symmetric-tree) |
+| [0110-balanced-binary-tree](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0145-binary-tree-postorder-traversal) |
 ## Binary Tree
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0101-symmetric-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0110-balanced-binary-tree](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0145-binary-tree-postorder-traversal) |
 ## Sliding Window
