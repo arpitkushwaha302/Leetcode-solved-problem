@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0287-find-the-duplicate-number) |
+| [0401-binary-watch](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0401-binary-watch) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 ## Pigeonhole Principle
 |  |
@@ -205,4 +206,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0509-fibonacci-number) |
+## Backtracking
+|  |
+| ------- |
+| [0401-binary-watch](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0401-binary-watch) |
 <!---LeetCode Topics End-->
