@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0011-container-with-most-water) |
 | [0088-merge-sorted-array](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0088-merge-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0287-find-the-duplicate-number) |
+| [0541-reverse-string-ii](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0541-reverse-string-ii) |
 ## Greedy
 |  |
 | ------- |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0409-longest-palindrome) |
 | [0520-detect-capital](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0520-detect-capital) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0521-longest-uncommon-subsequence-i) |
+| [0541-reverse-string-ii](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0541-reverse-string-ii) |
 ## Sorting
 |  |
 | ------- |
