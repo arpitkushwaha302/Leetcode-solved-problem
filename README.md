@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0067-add-binary) |
 | [0214-shortest-palindrome](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0214-shortest-palindrome) |
+| [0520-detect-capital](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0520-detect-capital) |
 ## Sorting
 |  |
 | ------- |
