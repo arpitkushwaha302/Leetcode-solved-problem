@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0067-add-binary) |
 | [0214-shortest-palindrome](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0214-shortest-palindrome) |
 | [0520-detect-capital](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0520-detect-capital) |
+| [0521-longest-uncommon-subsequence-i](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0521-longest-uncommon-subsequence-i) |
 ## Sorting
 |  |
 | ------- |
