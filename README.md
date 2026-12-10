@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0414-third-maximum-number) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0705-design-hashset](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0706-design-hashmap) |
 | [3364-minimum-positive-sum-subarray](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/3364-minimum-positive-sum-subarray) |
 ## Two Pointers
 |  |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0083-remove-duplicates-from-sorted-list](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0203-remove-linked-list-elements](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0203-remove-linked-list-elements) |
 | [0705-design-hashset](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0706-design-hashmap) |
 ## Recursion
 |  |
 | ------- |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0409-longest-palindrome) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0705-design-hashset](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0706-design-hashmap) |
 ## Math
 |  |
 | ------- |
@@ -215,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0214-shortest-palindrome](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0214-shortest-palindrome) |
 | [0572-subtree-of-another-tree](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0572-subtree-of-another-tree) |
 | [0705-design-hashset](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0706-design-hashmap) |
 ## Manacher
 |  |
 | ------- |
@@ -232,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0225-implement-stack-using-queues) |
 | [0705-design-hashset](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0706-design-hashmap) |
 ## Queue
 |  |
 | ------- |
