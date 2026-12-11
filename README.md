@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0287-find-the-duplicate-number) |
 | [0401-binary-watch](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0401-binary-watch) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [0868-binary-gap](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0868-binary-gap) |
 ## Pigeonhole Principle
 |  |
 | ------- |
