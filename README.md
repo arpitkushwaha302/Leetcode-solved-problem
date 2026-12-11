@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0520-detect-capital](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0520-detect-capital) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0541-reverse-string-ii](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0541-reverse-string-ii) |
+| [0796-rotate-string](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0796-rotate-string) |
 ## Sorting
 |  |
 | ------- |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0214-shortest-palindrome](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0214-shortest-palindrome) |
 | [0572-subtree-of-another-tree](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0572-subtree-of-another-tree) |
+| [0796-rotate-string](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0796-rotate-string) |
 ## Hash Function
 |  |
 | ------- |
