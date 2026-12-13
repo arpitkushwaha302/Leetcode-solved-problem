@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0088-merge-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0287-find-the-duplicate-number) |
 | [0541-reverse-string-ii](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0541-reverse-string-ii) |
+| [0696-count-binary-substrings](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0696-count-binary-substrings) |
 | [0876-middle-of-the-linked-list](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0876-middle-of-the-linked-list) |
 ## Greedy
 |  |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0520-detect-capital](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0520-detect-capital) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0541-reverse-string-ii](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0541-reverse-string-ii) |
+| [0696-count-binary-substrings](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0696-count-binary-substrings) |
 | [0796-rotate-string](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0796-rotate-string) |
 ## Sorting
 |  |
