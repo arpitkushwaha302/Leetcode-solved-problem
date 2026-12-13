@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0287-find-the-duplicate-number) |
 | [0414-third-maximum-number](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0414-third-maximum-number) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [0628-maximum-product-of-three-numbers](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0628-maximum-product-of-three-numbers) |
 | [0705-design-hashset](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0706-design-hashmap) |
 | [0867-transpose-matrix](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0867-transpose-matrix) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0069-sqrtx) |
 | [0509-fibonacci-number](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0509-fibonacci-number) |
+| [0628-maximum-product-of-three-numbers](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0628-maximum-product-of-three-numbers) |
 ## String
 |  |
 | ------- |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0088-merge-sorted-array) |
 | [0414-third-maximum-number](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0414-third-maximum-number) |
+| [0628-maximum-product-of-three-numbers](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0628-maximum-product-of-three-numbers) |
 ## Stack
 |  |
 | ------- |
