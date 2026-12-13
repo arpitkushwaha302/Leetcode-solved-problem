@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0414-third-maximum-number) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0628-maximum-product-of-three-numbers) |
+| [0643-maximum-average-subarray-i](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0643-maximum-average-subarray-i) |
 | [0705-design-hashset](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0706-design-hashmap) |
 | [0867-transpose-matrix](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0867-transpose-matrix) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0219-contains-duplicate-ii) |
+| [0643-maximum-average-subarray-i](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0643-maximum-average-subarray-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/3364-minimum-positive-sum-subarray) |
 ## Prefix Sum
 |  |
