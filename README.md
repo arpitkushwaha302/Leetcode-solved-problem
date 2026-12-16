@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0706-design-hashmap) |
 | [0819-most-common-word](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0819-most-common-word) |
+| [0821-shortest-distance-to-a-character](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0821-shortest-distance-to-a-character) |
 | [0867-transpose-matrix](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0867-transpose-matrix) |
 | [3364-minimum-positive-sum-subarray](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/3364-minimum-positive-sum-subarray) |
 ## Two Pointers
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0287-find-the-duplicate-number) |
 | [0541-reverse-string-ii](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0541-reverse-string-ii) |
 | [0696-count-binary-substrings](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0696-count-binary-substrings) |
+| [0821-shortest-distance-to-a-character](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0821-shortest-distance-to-a-character) |
 | [0876-middle-of-the-linked-list](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0876-middle-of-the-linked-list) |
 ## Greedy
 |  |
@@ -108,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0696-count-binary-substrings](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0696-count-binary-substrings) |
 | [0796-rotate-string](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0796-rotate-string) |
 | [0819-most-common-word](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0819-most-common-word) |
+| [0821-shortest-distance-to-a-character](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0821-shortest-distance-to-a-character) |
 ## Sorting
 |  |
 | ------- |
