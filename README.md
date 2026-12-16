@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0821-shortest-distance-to-a-character) |
 | [0823-binary-trees-with-factors](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0823-binary-trees-with-factors) |
+| [0832-flipping-an-image](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0867-transpose-matrix) |
 | [3364-minimum-positive-sum-subarray](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/3364-minimum-positive-sum-subarray) |
 ## Two Pointers
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0541-reverse-string-ii) |
 | [0696-count-binary-substrings](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0696-count-binary-substrings) |
 | [0821-shortest-distance-to-a-character](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0821-shortest-distance-to-a-character) |
+| [0832-flipping-an-image](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0832-flipping-an-image) |
 | [0876-middle-of-the-linked-list](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0876-middle-of-the-linked-list) |
 ## Greedy
 |  |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0401-binary-watch](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0401-binary-watch) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0693-binary-number-with-alternating-bits](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0693-binary-number-with-alternating-bits) |
+| [0832-flipping-an-image](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0832-flipping-an-image) |
 | [0868-binary-gap](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0868-binary-gap) |
 ## Pigeonhole Principle
 |  |
@@ -211,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0067-add-binary) |
+| [0832-flipping-an-image](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0867-transpose-matrix) |
 ## Newton's Method
 |  |
@@ -287,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0867-transpose-matrix) |
 ## Counting
 |  |
