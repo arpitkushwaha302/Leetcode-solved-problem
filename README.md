@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0706-design-hashmap) |
 | [0819-most-common-word](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0821-shortest-distance-to-a-character) |
+| [0823-binary-trees-with-factors](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0823-binary-trees-with-factors) |
 | [0867-transpose-matrix](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0867-transpose-matrix) |
 | [3364-minimum-positive-sum-subarray](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/3364-minimum-positive-sum-subarray) |
 ## Two Pointers
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0706-design-hashmap) |
 | [0819-most-common-word](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0819-most-common-word) |
+| [0823-binary-trees-with-factors](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0823-binary-trees-with-factors) |
 ## Math
 |  |
 | ------- |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0088-merge-sorted-array) |
 | [0414-third-maximum-number](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0628-maximum-product-of-three-numbers) |
+| [0823-binary-trees-with-factors](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0823-binary-trees-with-factors) |
 ## Stack
 |  |
 | ------- |
@@ -268,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0509-fibonacci-number) |
+| [0823-binary-trees-with-factors](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0823-binary-trees-with-factors) |
 ## Memoization
 |  |
 | ------- |
