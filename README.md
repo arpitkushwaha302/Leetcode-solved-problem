@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0674-longest-continuous-increasing-subsequence](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0705-design-hashset](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0706-design-hashmap) |
+| [0819-most-common-word](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0819-most-common-word) |
 | [0867-transpose-matrix](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0867-transpose-matrix) |
 | [3364-minimum-positive-sum-subarray](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/3364-minimum-positive-sum-subarray) |
 ## Two Pointers
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0705-design-hashset](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0706-design-hashmap) |
+| [0819-most-common-word](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0819-most-common-word) |
 ## Math
 |  |
 | ------- |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0541-reverse-string-ii) |
 | [0696-count-binary-substrings](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0696-count-binary-substrings) |
 | [0796-rotate-string](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0796-rotate-string) |
+| [0819-most-common-word](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0819-most-common-word) |
 ## Sorting
 |  |
 | ------- |
@@ -278,4 +281,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0867-transpose-matrix) |
+## Counting
+|  |
+| ------- |
+| [0819-most-common-word](https://github.com/arpitkushwaha302/Leetcode-solved-problem/tree/master/0819-most-common-word) |
 <!---LeetCode Topics End-->
